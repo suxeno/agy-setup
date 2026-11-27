@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "context7": {
+      "url": "https://mcp.context7.com/mcp/oauth"
+    },
+    "outline": {
+      "url": "https://outline.stickearn.net/mcp"
+    },
+    "atlassian": {
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    },
+    "metabase": {
+      "url": "https://metabase.stickearn.app/api/metabase-mcp",
+      "oauth": {
+        "scope": "agent:resource:read agent:content:read agent:query:run agent:content:write agent:sql:run"
+      }
+    },
+    "github": {
+      "command": "/bin/sh",
+      "args": [
+        "-c",
+        "export PATH=/opt/homebrew/bin:$PATH; exec npx -y mcp-remote https://api.githubcopilot.com/mcp/ --header \"Authorization: Bearer $(gh auth token)\""
+      ]
+    }
+  }
+}

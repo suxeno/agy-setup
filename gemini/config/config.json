@@ -1,0 +1,19 @@
+{
+  "plugins": {
+    "swarm": {
+      "enabled": true
+    }
+  },
+  "sidecars": {
+    "swarm/swarm_board": {
+      "projectId": "92037a36-9239-4a2a-812e-edb39c838fea",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "permissionGrantsV2Migrated": true,
+    "remoteControlHostname": "stickearns-macbook-pro-6-local-cosmic-corona",
+    "sandboxEnabledAtV2Migration": true
+  }
+}

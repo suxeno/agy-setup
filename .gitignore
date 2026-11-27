@@ -1,0 +1,15 @@
+.env
+.env.*
+**/.env
+**/.env.*
+**/secrets.yml
+**/secret-placeholder.key
+**/*.db
+**/*.db-*
+**/node_modules/
+**/sessions/
+**/cache/
+**/logs/
+.DS_Store
+__pycache__/
+*.py[cod]

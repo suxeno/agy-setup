@@ -1,0 +1,16 @@
+{
+  "gcp": {
+    "project": "project-4a795a13-63af-4473-af0",
+    "location": "global"
+  },
+  "model": "Gemini 4 Hydrogen (Medium)",
+  "trustedWorkspaces": [
+    "/Users/stickearn",
+    "/Users/stickearn/omp-setup",
+    "/Users/stickearn/aim_airflow",
+    "/Users/stickearn/.gemini/config",
+    "/Users/stickearn/agy-setup"
+  ],
+  "useG1Credits": true,
+  "verbosity": "high"
+}
