@@ -1,4 +1,5 @@
 {
+  "agentMode": "accept-edits",
   "gcp": {
     "project": "project-4a795a13-63af-4473-af0",
     "location": "global"

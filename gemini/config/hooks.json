@@ -1,0 +1,49 @@
+{
+  "orca-status": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "/bin/sh -c 'ORCA_HOOK_AGENT_PID=\"${PPID:-}\"; export ORCA_HOOK_AGENT_PID; if [ -n \"${ORCA_PANE_KEY-}${ORCA_AGENT_PANE-}\" ] && [ -f '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -r '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -x '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ]; then ORCA_ANTIGRAVITY_EVENT='\\''PreInvocation'\\'' /bin/sh '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\''; else printf '\\''%s\\n'\\'' '\\''{}'\\''; { exec 3<&0; { { command -p cat 2>/dev/null || cat; } <&3 || :; } >/dev/null 2>&1 & }; fi'",
+        "timeout": 10
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "/bin/sh -c 'ORCA_HOOK_AGENT_PID=\"${PPID:-}\"; export ORCA_HOOK_AGENT_PID; if [ -n \"${ORCA_PANE_KEY-}${ORCA_AGENT_PANE-}\" ] && [ -f '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -r '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -x '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ]; then ORCA_ANTIGRAVITY_EVENT='\\''PostInvocation'\\'' /bin/sh '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\''; else printf '\\''%s\\n'\\'' '\\''{}'\\''; { exec 3<&0; { { command -p cat 2>/dev/null || cat; } <&3 || :; } >/dev/null 2>&1 & }; fi'",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/bin/sh -c 'ORCA_HOOK_AGENT_PID=\"${PPID:-}\"; export ORCA_HOOK_AGENT_PID; if [ -n \"${ORCA_PANE_KEY-}${ORCA_AGENT_PANE-}\" ] && [ -f '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -r '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -x '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ]; then ORCA_ANTIGRAVITY_EVENT='\\''Stop'\\'' /bin/sh '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\''; else printf '\\''%s\\n'\\'' '\\''{\"decision\":\"\"}'\\''; { exec 3<&0; { { command -p cat 2>/dev/null || cat; } <&3 || :; } >/dev/null 2>&1 & }; fi'",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'ORCA_HOOK_AGENT_PID=\"${PPID:-}\"; export ORCA_HOOK_AGENT_PID; if [ -n \"${ORCA_PANE_KEY-}${ORCA_AGENT_PANE-}\" ] && [ -f '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -r '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -x '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ]; then ORCA_ANTIGRAVITY_EVENT='\\''PreToolUse'\\'' /bin/sh '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\''; else { exec 3<&0; { { command -p cat 2>/dev/null || cat; } <&3 || :; } >/dev/null 2>&1 & }; fi'",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'ORCA_HOOK_AGENT_PID=\"${PPID:-}\"; export ORCA_HOOK_AGENT_PID; if [ -n \"${ORCA_PANE_KEY-}${ORCA_AGENT_PANE-}\" ] && [ -f '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -r '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ] && [ -x '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\'' ]; then ORCA_ANTIGRAVITY_EVENT='\\''PostToolUse'\\'' /bin/sh '\\''/Users/stickearn/.orca/agent-hooks/antigravity-hook.sh'\\''; else printf '\\''%s\\n'\\'' '\\''{}'\\''; { exec 3<&0; { { command -p cat 2>/dev/null || cat; } <&3 || :; } >/dev/null 2>&1 & }; fi'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
